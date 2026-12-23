@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Données et résultats
+data/
+outputs/
+models/
+.cache/
+
+# Poids des modèles
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+
+# Secrets et identifiants
+.env
+.env.*
+!.env.example
